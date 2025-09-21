@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artisan AI 🎨</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Artisan AI 🎨</h1>
+            <p>Your personal marketing assistant for handmade crafts.</p>
+        </header>
+
+        <div class="main-content">
+
+            <div class="input-section">
+                <div id="image-preview-container" class="hidden">
+                    <img id="image-preview" src="#" alt="Your uploaded craft" />
+                    <p id="image-filename"></p>
+                </div>
+                <label for="imageUpload" class="custom-file-upload">
+                    Choose Image
+                </label>
+                <input type="file" id="imageUpload" accept="image/*">
+                <button id="generateBtn">✨ Generate Content</button>
+            </div>
+
+            <div class="output-section">
+                <div id="loader" class="spinner-container hidden">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <div id="results-container" class="hidden">
+                    <div id="results"></div>
+                </div>
+            </div>
+
+        </div> </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
